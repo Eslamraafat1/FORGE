@@ -95,3 +95,7 @@ A dark-first industrial identity built on semantic tokens — graphite surfaces,
 - The role model changes which actions the interface offers. It is a demonstration, **not** a security boundary.
 - Predictive-maintenance indicators are transparent demo calculations, not AI predictions.
 - No supplier is contacted and nothing is sent to any external system.
+
+---
+
+Built by [Eslam Raafat](https://new-portfolio-ashy-xi.vercel.app), freelance frontend developer in Egypt.
